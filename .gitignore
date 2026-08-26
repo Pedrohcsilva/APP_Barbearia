@@ -1,0 +1,98 @@
+# ==========================================
+# Barbearia do Pedro — Global .gitignore
+# ==========================================
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editors
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Environment and Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ------------------------------------------
+# Python / Backend
+# ------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite3
+barbearia_local.db
+test.db
+postgres_data/
+
+# ------------------------------------------
+# Android / Kotlin / Gradle
+# ------------------------------------------
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+local.properties
+.navigation/
+captures/
+output.json
+.externalNativeBuild/
+.cxx/
+
+# Built binaries and packages
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.kotlin_module
+
+# Keystores & signing
+*.jks
+*.keystore
+
+# Google Services / Crashlytics
+google-services.json
+crashlytics.properties
+crashlytics-build.properties

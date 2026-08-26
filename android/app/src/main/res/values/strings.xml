@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Barbearia do Pedro</string>
+    <string name="app_slogan">Corte, Estilo &amp; Tradição</string>
+    <string name="app_description">Gestão e Agendamento Profissional</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_agenda">Agenda</string>
+    <string name="nav_services">Serviços</string>
+    <string name="nav_clients">Clientes</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- Common Actions -->
+    <string name="action_login">Entrar</string>
+    <string name="action_register">Cadastrar</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_confirm">Confirmar</string>
+    <string name="action_schedule">Agendar Horário</string>
+    <string name="action_retry">Tentar novamente</string>
+    <string name="action_logout">Encerrar Sessão</string>
+    <string name="action_guest">Explorar como Convidado</string>
+    <string name="action_forgot_password">Esqueci minha senha</string>
+
+    <!-- Errors & Placeholders -->
+    <string name="error_generic">Ops! Algo deu errado</string>
+    <string name="error_network">Não foi possível conectar ao servidor. Verifique sua conexão.</string>
+    <string name="empty_appointments_title">Nenhum atendimento</string>
+    <string name="empty_appointments_message">Você não possui cortes marcados para este dia.</string>
+    <string name="empty_services_title">Nenhum serviço encontrado</string>
+    <string name="empty_clients_title">Nenhum cliente encontrado</string>
+</resources>
